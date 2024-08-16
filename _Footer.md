@@ -1,5 +1,5 @@
 Anymuschat
 
-|Nombre                | Rol           |
+|Nombre|Rol|
 |---------------------:|---------------|
-| Juan Camilo Acosta   |Desarrollador  |
+|Juan Camilo Acosta|Desarrollador|
