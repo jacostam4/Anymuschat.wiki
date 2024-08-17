@@ -1,4 +1,4 @@
 # Modelo conceptual
 [Enunciado del Proyecto](Enunciado_del_Proyecto)
 
-[Modelo conceptual](Modelo conceptual)
+[Modelo conceptual](Modelo_conceptual)
